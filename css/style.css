@@ -1,0 +1,14 @@
+
+body {
+    background-color: #f8f9fa;
+}
+
+.my-img  img{
+    max-width: 100% !important;
+    height: 250px !important;
+}
+
+input[type="email"] {
+    width: 50% !important;
+    margin: 0 auto !important;
+}
